@@ -7,32 +7,32 @@ nav_order: 5
 ## 📝 Academic Service
 
 ### **Journal Article Review**
-- Advances in Psychological Science (心理科学进展)
-- Applied Psychology Health and Well-Being
-- Applied Research in Quality of Life
-- BMC Psychology
-- BMC Public Health
-- British Journal of Mathematical and Statistical Psychology 
-- Death Studies
-- Humanities and Social Sciences Communications
-- International Journal of STEM Education \[IF: 10.7/11.4\]
-- Journal of Behavioral Data Science
-- Journal of Child and Family Studies
-- Journal of China Examinations (中国考试)
-- Journal of Pacific Rim Psychology
-- Mindfulness
-- Multivariate Behavioral Research
-- Psych Journal
-- Psychological Methods \[IF: 7.5/11.5\]
-- Psychometrika
-- Scientific Reports
-- Social Psychology of Education
-- Stress and Health
+- *Advances in Psychological Science (心理科学进展)*
+- *Applied Psychology Health and Well-Being*
+- *Applied Research in Quality of Life*
+- *BMC Psychology*
+- *BMC Public Health*
+- *British Journal of Mathematical and Statistical Psychology*
+- *Death Studies*
+- *Humanities and Social Sciences Communications*
+- *International Journal of STEM Education* \[IF: 10.7/11.4\]
+- *Journal of Behavioral Data Science*
+- *Journal of Child and Family Studies*
+- *Journal of China Examinations (中国考试)*
+- *Journal of Pacific Rim Psychology*
+- *Mindfulness*
+- *Multivariate Behavioral Research*
+- *Psych Journal*
+- *Psychological Methods* \[IF: 7.5/11.5\]
+- *Psychometrika*
+- *Scientific Reports*
+- *Social Psychology of Education*
+- *Stress and Health*
 
 
 ### **Journal Editing**
-- Acta Psychologica Sinica (心理学报), Editorial Assistant (2026)
-- Psych Journal, Editorial Assistant (2026)
+- *Acta Psychologica Sinica (心理学报)*, Editorial Assistant (2026)
+- *Psych Journal*, Editorial Assistant (2026)
 
 ---
 
