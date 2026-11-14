@@ -24,26 +24,12 @@ nav_order: 4
 
 ---
 
-## 🧩 Invited Talks, Workshops & Guest Lectures
+## 🧩 Invited Talks
 
-11. **Luo, X.** (2026, Jun, Groningen, Netherlands). *A multi-agent conversational AI system for depression screening*. LaBlab Meeting, Department of Psychometrics & Statistics, University of Groningen.
+4.	**Luo, X.** (2026, Nov, Groningen, Netherlands). *Before choosing a model: A decision framework for prediction modeling with ecological momentary assessment data*. LaBlab Meeting, University of Groningen.
 
-10. **Luo, X.** (2026, May, Groningen, Netherlands). *Beyond aggregate accuracy: A Bayesian time-varying autoregressive model and its multilevel extension with pointwise trajectory evaluation*. Psychometrics & Statistics Research Meeting, University of Groningen.
+3. **Luo, X.** (2026, Jun, Groningen, Netherlands). *A multi-agent conversational AI system for depression screening*. LaBlab Meeting, Department of Psychometrics & Statistics, University of Groningen.
 
-9. **Luo, X.** (2026, Apr, Groningen, Netherlands). *From cross-lagged effects to feedback loops: Modeling reciprocal dynamics in intensive longitudinal data*. Stress in Action Project Meeting, University of Groningen.
+2. **Luo, X.** (2026, May, Groningen, Netherlands). *Beyond aggregate accuracy: A Bayesian time-varying autoregressive model and its multilevel extension with pointwise trajectory evaluation*. Psychometrics & Statistics Research Meeting, University of Groningen.
 
-8. **Luo, X.** (2025, Mar, Beijing, China). *A psychologist's path into quantitative methods: Building a research identity that bridges methodology and application*. National Scholarship Academic Salon, Faculty of Psychology, Beijing Normal University. \[**Invited as a National Scholarship recipient**\] [event report](https://mp.weixin.qq.com/s/2IibJoFM_J3xaIFKCjC9Ww)
-
-7. **Luo, X.** (2024, Jun, Beijing, China). *Planning and executing an undergraduate thesis: Topic selection, advisor fit, and preparing for the defense*. Outstanding Undergraduate Thesis Experience Sharing Session, Faculty of Psychology, Beijing Normal University. [event report](https://mp.weixin.qq.com/s/Qhn6zASpl_m3HUFO8aP6kg)
-
-6. **Luo, X.** (2023, Dec, Beijing, China). *Modeling psychological processes as dynamic systems: Behind an award-winning research project on food cravings and unhealthy snacking*. Invited workshop for undergraduate students, Faculty of Psychology, Beijing Normal University. \[Based on work awarded **First Prize**, "Jingshi Cup" Academic Science and Technology Competition\] [event report](https://mp.weixin.qq.com/s/0ho8Q4C6Hc31-9QsWefp3w)
-
-5. **Luo, X.** (2023, Nov, Beijing, China). *From macro to micro timescale: What and how can we gain from intensive longitudinal studies?* Faculty of Psychology, Beijing Normal University.
-
-4. **Luo, X.** (2023, Jun, Online). *Intensive longitudinal studies: What, why and how?* School of Psychology, Sichuan Normal University.
-
-3. **Luo, X.** (2023, Apr, Beijing, China). *Telling a compelling academic story: Why, what & how*. Invited guest lecture, undergraduate course on Academic Writing, Faculty of Psychology, Beijing Normal University.
-
-2. **Luo, X.** (2023, Mar, Beijing, China). *Building a research profile as an undergraduate: Preparing for postgraduate recommendation in psychology*. Invited guest lecture, undergraduate course, Beijing Normal University.
-
-1. **Luo, X.** (2022, Dec, Online). *Pathways into a research career: A panel discussion on graduate study in psychology*. Beijing Normal University at Zhuhai. [event report](https://mp.weixin.qq.com/s/F3U_mhFjjbTEB3gmstV1jQ)
+1. **Luo, X.** (2026, Apr, Groningen, Netherlands). *From cross-lagged effects to feedback loops: Modeling reciprocal dynamics in intensive longitudinal data*. Stress in Action Project Meeting, University of Groningen.

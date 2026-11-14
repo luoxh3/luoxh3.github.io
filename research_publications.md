@@ -46,7 +46,12 @@ Substantive journals:
 ---
 ## Peer‐Reviewed Articles
 
-22. <span style="display:inline-block;width:18px;height:18px;background-color:#6398b0;border-radius:3px;vertical-align:middle;margin-right:4px;"></span>  **Luo, X.**, Dou, J., & Liu, H.\* (Accepted). When standard two-method measurement planned missing designs reach their limits: Time-embedded adaptations for intensive longitudinal studies. ***Behavior Research Methods***. \[IF: 5/7.2, Q1\]
+22. <span style="display:inline-block;width:18px;height:18px;background-color:#6398b0;border-radius:3px;vertical-align:middle;margin-right:4px;"></span>  **Luo, X.**, Dou, J., & Liu, H.\* (2026). When standard two-method measurement planned missing designs reach their limits: Time-embedded adaptations for intensive longitudinal studies. ***Behavior Research Methods***. \[[doi](https://doi.org/10.3758/s13428-026-03235-2)\] \[IF: 5/7.2, Q1\]
+    <details>
+        <summary>Click to expand for more details</summary>
+        - <em>Download the full article</em> : <a href="/assets/pdfs/2026_BRM_Two-Method Designs in Intensive Longitudinal Study.pdf">Download PDF</a><br>
+        - <em>Open Data & Code</em> : <a href="https://osf.io/sh8yc/">OSF Repository</a>
+    </details>
 
 21. <span style="display:inline-block;width:18px;height:18px;background-color:#6398b0;border-radius:3px;vertical-align:middle;margin-right:4px;"></span>  **Luo, X.**, Hu, Y.\*, & Liu, H.\* (2026). Examining within-person variability of each individual: How should we deal with non-varying individuals? ***Behavior Research Methods***. \[[doi](https://doi.org/10.3758/s13428-026-03171-1)\] \[IF: 5/7.2, Q1\]
     <details>
@@ -174,6 +179,6 @@ Substantive journals:
 ---
 ## Manuscripts Under Review or Revised & Resubmit
 
-3. <span style="display:inline-block;width:18px;height:18px;background-color:#6398b0;border-radius:3px;vertical-align:middle;margin-right:4px;"></span>  **Luo, X.**, Castro-Alvarez, S., & Liu, H.\*, & Bringmann, L. F. (under review). Beyond aggregate accuracy: A Bayesian time-varying autoregressive model and its multilevel extension. [Preprint](https://doi.org/10.31234/osf.io/h9m8e_v1)
+3. <span style="display:inline-block;width:18px;height:18px;background-color:#6398b0;border-radius:3px;vertical-align:middle;margin-right:4px;"></span>  **Luo, X.**, Castro-Alvarez, S., & Liu, H.\*, & Bringmann, L. F. (in revision). Beyond aggregate accuracy: A Bayesian time-varying autoregressive model and its multilevel extension. [Preprint](https://doi.org/10.31234/osf.io/h9m8e_v1)
 2. <span style="display:inline-block;width:18px;height:18px;background-color:#6398b0;border-radius:3px;vertical-align:middle;margin-right:4px;"></span>  **Luo, X.**, Liu, Y., Liu, H.\*, & Bringmann, L. F. (under review). Beyond pre-post comparisons: A comprehensive effect size framework for intensive longitudinal interventions via time-varying modeling. [Preprint](https://doi.org/10.31234/osf.io/tm6k8_v1)
 1. <span style="display:inline-block;width:18px;height:18px;background-color:#6398b0;border-radius:3px;vertical-align:middle;margin-right:4px;"></span>  Liu, Y., **Luo, X.**, Dong, J., Hu, Y.\*, Liu, H.\*, & Bauer, D. (under review). Two-stage estimation of latent variable regression models: A general, root-n consistent solution.
