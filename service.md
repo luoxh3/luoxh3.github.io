@@ -15,15 +15,16 @@ nav_order: 5
 - *British Journal of Mathematical and Statistical Psychology*
 - *Death Studies*
 - *Humanities and Social Sciences Communications*
-- *International Journal of STEM Education* \[IF: 10.7/11.4\]
+- *International Journal of STEM Education* \[IF: 11.4\]
 - *Journal of Behavioral Data Science*
 - *Journal of Child and Family Studies*
 - *Journal of China Examinations (中国考试)*
 - *Journal of Pacific Rim Psychology*
+- *Methods in Psychology*
 - *Mindfulness*
 - *Multivariate Behavioral Research*
 - *Psych Journal*
-- *Psychological Methods* \[IF: 7.5/11.5\]
+- *Psychological Methods* \[IF: 11.5\]
 - *Psychometrika*
 - *Scientific Reports*
 - *Social Psychology of Education*
