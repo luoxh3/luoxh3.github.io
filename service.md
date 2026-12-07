@@ -22,6 +22,7 @@ nav_order: 5
 - *Journal of Pacific Rim Psychology*
 - *Methods in Psychology*
 - *Mindfulness*
+- *Motivation and Emotion*
 - *Multivariate Behavioral Research*
 - *Psych Journal*
 - *Psychological Methods* \[IF: 11.5\]
